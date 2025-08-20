@@ -1,11 +1,14 @@
 # Forged Review
 
+> [!NOTE]
+> All steps shown are for educational purposes only.
+
 ## Link to Video (German):
 [Watch the Video to this Challenge](https://www.loom.com/share/25dda056044342b9bdfee0f004d2a80b?sid=21d2c687-5540-42ff-818c-c75fd53e4a75)
 
 ## Table of Contents
 
-1. [Challange Introduction](#challange-introduction)
+1. [Challenge Introduction](#challenge-introduction)
 2. [Hints](#hints)
 3. [What do you need](#what-do-you-need-to-solve)
 4. [Solution](#solution)
@@ -14,10 +17,10 @@
 
 
 
-## Challange Introduction
+## Challenge Introduction
 
 **Difficulty**
-- 3-Star-Challange
+- 3-Star-Challenge
 
 **Category**
 - Broken Access Control
@@ -71,7 +74,7 @@ Switch the Interceptor mode on in Burpsuite and submit the review.
 Look in Burpsuite to the patch request and change the id of the review to the copied one.
 
 **Step 10:**
-Forward it to Solve the Challange. You see now the new review from the other user.
+Forward it to Solve the Challenge. You see now the new review from the other user.
 
 
 

@@ -1,11 +1,14 @@
 # Client-side XSS Protection
 
+> [!NOTE]
+> All steps shown are for educational purposes only.
+
 ## Link to Video (German):
 [Watch the Video to this Challenge](https://www.loom.com/share/45cb84e24305483f9a73b747ba4573a3?sid=22f94e09-cbb1-4648-8b38-00d9115138d6)
 
 ## Table of Contents
 
-1. [Challange Introduction](#challange-introduction)
+1. [Challenge Introduction](#challenge-introduction)
 2. [Hints](#hints)
 3. [What do you need](#what-do-you-need-to-solve)
 4. [Solution](#solution)
@@ -14,13 +17,13 @@
 
 
 
-## Challange Introduction
+## Challenge Introduction
 
 **Difficulty**
-- 3-Star-Challange
+- 3-Star-Challenge
 
 **Category**
-- XSS
+- Persistend Client-Side XSS
 
 **Description**
 - Perform a persisted XSS attack with `<iframe src="javascript:alert(´xss´)">` bypassing a client-side security mechanism.
@@ -57,7 +60,7 @@ Switch to Burpsuite and look in the Post Request and search the email string.
 Rewrite the sting to `<iframe src="javascript:alert(´xss´)">`.
 
 **Step 5:**
-Forward it to Solve the Challange
+Forward it to Solve the Challenge
 
 **Extra Step Confirm**
 Login to the Admin Account and go to the Admin interface now you became a alert with xss in it.

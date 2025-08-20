@@ -1,11 +1,14 @@
 # Deluxe Fraud
 
+> [!NOTE]
+> All steps shown are for educational purposes only.
+
 ## Link to Video (German):
 [Watch the Video to this Challenge](https://www.loom.com/share/a9ee4cd1bcc74aacbcdd66d629557f67?sid=c4378a77-1a85-4d7e-9e28-fcccc42e19ac)
 
 ## Table of Contents
 
-1. [Challange Introduction](#challange-introduction)
+1. [Challenge Introduction](#challenge-introduction)
 2. [Hints](#hints)
 3. [What do you need](#what-do-you-need-to-solve)
 4. [Solution](#solution)
@@ -14,10 +17,10 @@
 
 
 
-## Challange Introduction
+## Challenge Introduction
 
 **Difficulty**
-- 3-Star-Challange
+- 3-Star-Challenge
 
 **Category**
 - Improper Input Validation
@@ -61,7 +64,7 @@ Click on Pay 49.00
 Switch to Burpsuite and look in the Post Request. Search the payment Method "Wallet" and clear the string to "".
 
 **Step 6:**
-Forward it to Solve the Challange
+Forward it to Solve the Challenge
 
 **Extra Step Confirm**
 Switch to the Membership site if not automatically redirected `http://127.0.0.1:3000/#/deluxe-membership`, on the top you can read "You are already a deluxe member!"
