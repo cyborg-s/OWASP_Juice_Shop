@@ -1,4 +1,7 @@
-# OWASP Juice Shop Challange abgabe
+# OWASP Juice Shop Challenge abgabe
+
+> [!NOTE]
+> All steps shown are for educational purposes only.
 
 ## Table of Content
 
@@ -8,7 +11,7 @@
         -[XSS](#xss-cross-site-scripting)
         -[Improper Input Validation](#improper-input-validation)
         -[Broken Access Control](#broken-access-control)
-4. [The Solved Challanges](#solved-challanges)
+4. [The Solved Challenges](#solved-challenges)
 
 
 
@@ -19,9 +22,6 @@ In this repository I explain how to solve the chalanges
 - Deluxe Fraud (Improper Input Validation)
 - Forged Review (Broken Access Control)
   
-
-> [!NOTE]
-> All steps shown are for educational purposes only.
 
 ## What is the OWASP Juice Shop?
 
@@ -174,7 +174,7 @@ Improper input validation means that an application does not check user input, o
 - Trigger alerts when someone repeatedly attempts to access protected resources.
 
 
-## Solved Challanges
+## Solved Challenges
 
 | Name | Category | Discription | Link |
 |----|----|----|----|
